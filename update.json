@@ -1,7 +1,1 @@
-{
-  "versionCode": 67,
-  "versionName": "0.67-probe",
-  "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk",
-  "sha256": "6cb4d77bdb98656aa6e456622a42d24fb1b64d7deb66896a9d7d5ae78eea5270",
-  "notes": "0.67: أوضاع بألوان جميلة متناسقة + طبقة قوية + باكلايت وDNR يدوي فقط + تمدد سواد يوضح المظلم"
-}
+{"versionCode": 68, "versionName": "0.68-probe", "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk", "sha256": "2bd5e3551445b732db3315c58f2a9888add35e43baff71076ddad06e6d9b1477", "notes": "0.68: إصلاح الصبغة البنية وألوان طبيعية"}
