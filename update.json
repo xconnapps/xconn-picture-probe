@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "0.14-probe",
+  "versionCode": 17,
+  "versionName": "0.17-probe",
   "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk",
-  "sha256": "78012a9f7173e28ec6e168a614eae348199f5531bb40c3444197e62d0cf48059",
-  "notes": "0.14: حدّة وسواد لكل وضع، تطبيق صامت"
+  "sha256": "d552e06e0c3d2511897d0a456fe7adafdf16e46e0885ac83b335c889067d94bf",
+  "notes": "0.17: قائمة نظيفة، صورة وصوت"
 }
