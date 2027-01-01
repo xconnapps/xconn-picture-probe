@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "0.8-probe",
+  "versionCode": 11,
+  "versionName": "0.11-probe",
   "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk",
-  "sha256": "f5f098da889bcefd8daf1d78f17916e3d08999802bbe03147bdf6fe9f9975cf1",
-  "notes": "0.8: لوحة احترافية بشعار xconn، صفر ثلاث مرات، شاشات شركة مباشرة"
+  "sha256": "dd18ccd5fdccd9bde2e5735e0cfdc0baf654c14c78ad4bf53629c5bcf6f1b53b",
+  "notes": "0.11: رجوع مرتين، شفافية القائمة، فلتر SD داخل القائمة"
 }
