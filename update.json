@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "0.30-probe",
+  "versionCode": 31,
+  "versionName": "0.31-probe",
   "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk",
-  "sha256": "41e0aca63ee66be9fb0f4b4503e98265f347520341251ece88b8241c1652efeb",
-  "notes": "0.30: فلاتر صوت وإصلاح ألوان"
+  "sha256": "176acf66e4537d2af63e3ad618c482a060309ecc6bb40f4017dabd45a8988924",
+  "notes": "0.31: إصلاح الأتمتة"
 }
