@@ -1,7 +1,7 @@
 {
-  "versionCode": 53,
-  "versionName": "0.53-probe",
+  "versionCode": 57,
+  "versionName": "0.57-probe",
   "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk",
-  "sha256": "b872bd938befa9e2839ba965aec7df76829096407236dd583fb591ac119e300e",
-  "notes": "0.53: DNR وباكلايت بتطبيق فعلي متحقق + إزالة ضبابية + استعادة التعديلات تلقائيًا بعد إعادة التشغيل."
+  "sha256": "694834abb79ef02ee3578b6106e97ba14ecbf51cbb0da5c3dca4b04767c02121",
+  "notes": "0.57: إصلاح الحفظ الثابت وأتمتة سريعة + ضبابية أقوى 0-80 + إصلاح DNR + دفء وتناسق ألوان + إصلاح البياض الضبابي."
 }
