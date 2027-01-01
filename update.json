@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "0.24-probe",
+  "versionCode": 26,
+  "versionName": "0.26-probe",
   "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk",
-  "sha256": "2aec4e72874c96b475d3d9b188c600a9a0f6b5ea0696bc016a10a4d4b5866c29",
-  "notes": "0.24: إذن الإعدادات وتجربة الصوت"
+  "sha256": "bf3f1a39cd2135c06bbbf35060f6f6c2fe2ae2dae8dcfcb92b872ca98bbadb12",
+  "notes": "0.26: تطبيق تلقائي ورجوع"
 }
