@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "0.29-probe",
+  "versionCode": 30,
+  "versionName": "0.30-probe",
   "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk",
-  "sha256": "ff731e4cb50caa5992da2b77be796e8f8941eda4c50d9cd1e884d642ff1d6b04",
-  "notes": "0.29: إصلاح HDR 2160"
+  "sha256": "41e0aca63ee66be9fb0f4b4503e98265f347520341251ece88b8241c1652efeb",
+  "notes": "0.30: فلاتر صوت وإصلاح ألوان"
 }
