@@ -1,7 +1,7 @@
 {
-  "versionCode": 62,
-  "versionName": "0.62-probe",
+  "versionCode": 63,
+  "versionName": "0.63-probe",
   "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk",
-  "sha256": "e178c040c512cb5c7aa0e7cd2cf49c84d7e1d90d1e274255eee4d57ceaa7f4e5",
-  "notes": "0.62: باكلايت بعد ثانية من توقف المؤشر + DNR دائمًا Auto + حذف إصلاح HDR + سواد وضبابية ثنائية + فلاتر صوت وألعاب وقرآن"
+  "sha256": "ea3629771f50c6ddc9931235a654ccacfd264f57b705bec9def8162b3e648a4a",
+  "notes": "0.63: حل جذري: طبقة تحكم ثابتة بالألوان والتفاصيل نفس التعديل كل مرة، أتمتة للباكلايت وDNR Auto والصوت فقط."
 }
