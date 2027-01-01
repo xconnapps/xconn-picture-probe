@@ -1,7 +1,7 @@
 {
-  "versionCode": 50,
-  "versionName": "0.50-probe",
+  "versionCode": 51,
+  "versionName": "0.51-probe",
   "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk",
-  "sha256": "78013f00320181138965cdeb6092575642dc2583fc2d2e3a32f6b0789c857f73",
-  "notes": "0.50: الصوت ثابت"
+  "sha256": "3abcedeac3a56c0556fdd79a62064ce9dc0ac185770a414d477752d0cc66ddcb",
+  "notes": "0.51: إلغاء SD"
 }
