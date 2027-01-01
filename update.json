@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "0.13-probe",
+  "versionCode": 14,
+  "versionName": "0.14-probe",
   "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk",
-  "sha256": "11c8da9a2a3f6b67d9ce107acaf5b27998e9f78004ab989bc68f500869cddc8e",
-  "notes": "0.13: إصلاح إعادة فتح القائمة، بلا بهتان، مقارنة قبل/بعد"
+  "sha256": "78012a9f7173e28ec6e168a614eae348199f5531bb40c3444197e62d0cf48059",
+  "notes": "0.14: حدّة وسواد لكل وضع، تطبيق صامت"
 }
