@@ -1,7 +1,7 @@
 {
-  "versionCode": 52,
-  "versionName": "0.52-probe",
+  "versionCode": 53,
+  "versionName": "0.53-probe",
   "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk",
-  "sha256": "a07d0bc0a47fc6a8ce3c7160f3e885d5ae21f002ed7066ce1fd2e5e8e9718787",
-  "notes": "0.52: فلاتر الصوت"
+  "sha256": "b872bd938befa9e2839ba965aec7df76829096407236dd583fb591ac119e300e",
+  "notes": "0.53: DNR وباكلايت بتطبيق فعلي متحقق + إزالة ضبابية + استعادة التعديلات تلقائيًا بعد إعادة التشغيل."
 }
