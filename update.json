@@ -1,7 +1,7 @@
 {
-  "versionCode": 48,
-  "versionName": "0.48-probe",
+  "versionCode": 49,
+  "versionName": "0.49-probe",
   "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk",
-  "sha256": "bb45f3c5f8a0ccf67e2f51634956505711f3c19d10be0d202eae3630ac53f72e",
-  "notes": "0.48: ألوان مخصصة"
+  "sha256": "a636234bf604453bb2e24abb2469379670719749fa14f0665d1e53f444118dea",
+  "notes": "0.49: أداة HDR"
 }
