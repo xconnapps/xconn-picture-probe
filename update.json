@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "0.11-probe",
+  "versionCode": 13,
+  "versionName": "0.13-probe",
   "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk",
-  "sha256": "dd18ccd5fdccd9bde2e5735e0cfdc0baf654c14c78ad4bf53629c5bcf6f1b53b",
-  "notes": "0.11: رجوع مرتين، شفافية القائمة، فلتر SD داخل القائمة"
+  "sha256": "11c8da9a2a3f6b67d9ce107acaf5b27998e9f78004ab989bc68f500869cddc8e",
+  "notes": "0.13: إصلاح إعادة فتح القائمة، بلا بهتان، مقارنة قبل/بعد"
 }
