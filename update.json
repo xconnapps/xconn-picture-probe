@@ -1,7 +1,7 @@
 {
-  "versionCode": 57,
-  "versionName": "0.57-probe",
+  "versionCode": 58,
+  "versionName": "0.58-probe",
   "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk",
-  "sha256": "694834abb79ef02ee3578b6106e97ba14ecbf51cbb0da5c3dca4b04767c02121",
-  "notes": "0.57: إصلاح الحفظ الثابت وأتمتة سريعة + ضبابية أقوى 0-80 + إصلاح DNR + دفء وتناسق ألوان + إصلاح البياض الضبابي."
+  "sha256": "429be92b36a57396d1993774f313548c66da70a0f9780b6d784e056f8c607183",
+  "notes": "0.58: إصلاح رجوع الأتمتة: خروج واحد للقناة بلا خطوات زائدة"
 }
