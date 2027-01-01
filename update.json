@@ -1,7 +1,7 @@
 {
-  "versionCode": 64,
-  "versionName": "0.64-probe",
+  "versionCode": 67,
+  "versionName": "0.67-probe",
   "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk",
-  "sha256": "bff4bd27054aa6aa314ac3a26ae46253f129d9b9690c2afb211f1eef72e4bb99",
-  "notes": "0.64: معاينة قبل/بعد + حدة وسواد وضبابية بالطبقة فقط"
+  "sha256": "6cb4d77bdb98656aa6e456622a42d24fb1b64d7deb66896a9d7d5ae78eea5270",
+  "notes": "0.67: أوضاع بألوان جميلة متناسقة + طبقة قوية + باكلايت وDNR يدوي فقط + تمدد سواد يوضح المظلم"
 }
