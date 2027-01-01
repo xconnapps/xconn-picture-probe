@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "0.26-probe",
+  "versionCode": 27,
+  "versionName": "0.27-probe",
   "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk",
-  "sha256": "bf3f1a39cd2135c06bbbf35060f6f6c2fe2ae2dae8dcfcb92b872ca98bbadb12",
-  "notes": "0.26: تطبيق تلقائي ورجوع"
+  "sha256": "fd422cf43b08845a83da739ab14208282aed8319babc75f4464740fbf7a89cb3",
+  "notes": "0.27: القائمة تبقى، الأصفر مرتين"
 }
