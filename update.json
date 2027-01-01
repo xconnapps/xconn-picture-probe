@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "0.47-probe",
+  "versionCode": 48,
+  "versionName": "0.48-probe",
   "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk",
-  "sha256": "d158944838ab81f017e85447985346b20d721ff8d04a888c47022083854fb2bf",
-  "notes": "0.47: أوضاع مميزة"
+  "sha256": "bb45f3c5f8a0ccf67e2f51634956505711f3c19d10be0d202eae3630ac53f72e",
+  "notes": "0.48: ألوان مخصصة"
 }
