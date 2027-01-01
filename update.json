@@ -1,0 +1,7 @@
+{
+  "versionCode": 6,
+  "versionName": "0.6-probe",
+  "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk",
+  "sha256": "d6e8250391bc4a1a78c1d2982c2e6d645b793a5b6ffce950420848e00f5eb8aa",
+  "notes": "0.6: أوضاع صورة جاهزة، تحسين SD، ذكاء تجميل، تحديث تلقائي، لوحة MENU"
+}
