@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "0.22-probe",
+  "versionCode": 23,
+  "versionName": "0.23-probe",
   "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk",
-  "sha256": "c5c0b93e90ef79b64ede93774022625238c8e1c934d66fae095a3da86d7e3222",
-  "notes": "0.22: DNR ووضع xconn-QLED"
+  "sha256": "483eae8dc9f7358efaa432f1f696c7e5f832844d24b8fa5f185074efab40d297",
+  "notes": "0.23: إصلاح حفظ الإعدادات"
 }
