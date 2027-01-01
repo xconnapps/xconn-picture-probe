@@ -1,7 +1,7 @@
 {
-  "versionCode": 58,
-  "versionName": "0.58-probe",
+  "versionCode": 62,
+  "versionName": "0.62-probe",
   "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk",
-  "sha256": "429be92b36a57396d1993774f313548c66da70a0f9780b6d784e056f8c607183",
-  "notes": "0.58: إصلاح رجوع الأتمتة: خروج واحد للقناة بلا خطوات زائدة"
+  "sha256": "e178c040c512cb5c7aa0e7cd2cf49c84d7e1d90d1e274255eee4d57ceaa7f4e5",
+  "notes": "0.62: باكلايت بعد ثانية من توقف المؤشر + DNR دائمًا Auto + حذف إصلاح HDR + سواد وضبابية ثنائية + فلاتر صوت وألعاب وقرآن"
 }
