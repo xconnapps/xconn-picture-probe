@@ -1,7 +1,7 @@
 {
-  "versionCode": 63,
-  "versionName": "0.63-probe",
+  "versionCode": 64,
+  "versionName": "0.64-probe",
   "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk",
-  "sha256": "ea3629771f50c6ddc9931235a654ccacfd264f57b705bec9def8162b3e648a4a",
-  "notes": "0.63: حل جذري: طبقة تحكم ثابتة بالألوان والتفاصيل نفس التعديل كل مرة، أتمتة للباكلايت وDNR Auto والصوت فقط."
+  "sha256": "bff4bd27054aa6aa314ac3a26ae46253f129d9b9690c2afb211f1eef72e4bb99",
+  "notes": "0.64: معاينة قبل/بعد + حدة وسواد وضبابية بالطبقة فقط"
 }
