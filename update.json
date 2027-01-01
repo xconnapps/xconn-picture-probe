@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "0.21-probe",
+  "versionCode": 22,
+  "versionName": "0.22-probe",
   "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk",
-  "sha256": "77bfdb5eb57041495bf25746b43bc8b91392ae83b0996a019e848fcf6fae0a0a",
-  "notes": "0.21: تحكم HDR ومؤثرات صوت"
+  "sha256": "c5c0b93e90ef79b64ede93774022625238c8e1c934d66fae095a3da86d7e3222",
+  "notes": "0.22: DNR ووضع xconn-QLED"
 }
