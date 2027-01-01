@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "0.18-probe",
+  "versionCode": 19,
+  "versionName": "0.19-probe",
   "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk",
-  "sha256": "6c21db97a4d8fa52f750a4465b0a48bda4d8e1c78225198a1de1e8446cf8289d",
-  "notes": "0.18: الوضع المختار ملوّن، حدّة وسواد"
+  "sha256": "1f0e3faae9af37f5c2b26686e24a2fa879f4fbddf0a18245d1a71b0cf08c9f84",
+  "notes": "0.19: تحذير دولبي فيجن"
 }
