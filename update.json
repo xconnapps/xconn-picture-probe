@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "0.27-probe",
+  "versionCode": 28,
+  "versionName": "0.28-probe",
   "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk",
-  "sha256": "fd422cf43b08845a83da739ab14208282aed8319babc75f4464740fbf7a89cb3",
-  "notes": "0.27: القائمة تبقى، الأصفر مرتين"
+  "sha256": "644657b823068b905641a4228fc58d78284249e286f56276bcdb1915ebfa1d3d",
+  "notes": "0.28: تحكم سريع جدا"
 }
