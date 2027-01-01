@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "0.34-probe",
+  "versionCode": 35,
+  "versionName": "0.35-probe",
   "apkUrl": "https://github.com/xconnapps/xconn-picture-probe/releases/latest/download/XconnPictureProbe.apk",
-  "sha256": "a27d78d9250b0e283a3a2c7b7ccbe7caab6fc512bc6b98ae766864b1cf73fbfc",
-  "notes": "0.34: إلغاء الصبغات"
+  "sha256": "2fe2db41fe197d7d6003f0baca69c30f8218f4f933741300cb890fba35e1492d",
+  "notes": "0.35: أوضاع مميزة"
 }
